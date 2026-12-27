@@ -1,0 +1,22 @@
+{
+  "name": "THE WEALTH OFFICE",
+  "short_name": "Wealth Office",
+  "start_url": "./the_wealth_office.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#49332a",
+  "theme_color": "#49332a",
+  "description": "Private, encrypted personal wealth workspace.",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
